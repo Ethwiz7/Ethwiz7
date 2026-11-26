@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Vincent, full-stack developer building ETW Journal" width="100%">
+  <img src="assets/banner.svg" alt="Vincent, full-stack developer building ETW Journal. A P&amp;L calendar of trading days sits on the right." width="100%">
 </p>
 
 I build web products end to end: the interface people use, the server behind it, and the integrations that keep the data flowing. Most of my time right now goes into **ETW Journal**, a trading journal that pulls trades straight from the broker and turns them into a clear picture of how someone actually trades.
